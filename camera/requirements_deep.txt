@@ -1,0 +1,14 @@
+# RAFT-Stereo 推理依赖。
+# PyTorch 的 CUDA 版本请按本机显卡和 CUDA 版本从 pytorch.org 选择对应安装命令。
+torch>=1.11
+numpy>=1.21
+# 1.14+ 与 NumPy 2.x 兼容；推理脚本会延迟导入其可选插值模块。
+scipy>=1.14
+opt-einsum>=3.3
+Pillow>=8.0
+
+# 项目原有步骤和可选显示功能使用 OpenCV。
+opencv-python>=4.5
+
+# IGEV++ 官方代码依赖此版本的 MobileNetV2 接口。
+timm==0.5.4

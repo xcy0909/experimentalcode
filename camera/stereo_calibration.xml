@@ -1,0 +1,115 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<rms_reprojection_error>0.29104596302932234</rms_reprojection_error>
+<image_width>640</image_width>
+<image_height>480</image_height>
+<square_size_m>0.0089999999999999993</square_size_m>
+<unit_to_mm>1000.</unit_to_mm>
+<left_camera_matrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    936.07400867752654 0. 340.08346254277996 0. 934.34546492478012
+    252.69310523851493 0. 0. 1.</data></left_camera_matrix>
+<left_distortion_coefficients type_id="opencv-matrix">
+  <rows>1</rows>
+  <cols>5</cols>
+  <dt>d</dt>
+  <data>
+    -0.44706493320577223 0.23121163438207556 -0.0038452459278219692
+    0.0019344374205087003 -0.085076963585098739</data></left_distortion_coefficients>
+<right_camera_matrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    901.1144012494052 0. 320.02854737920541 0. 901.071460333662
+    230.55257897097266 0. 0. 1.</data></right_camera_matrix>
+<right_distortion_coefficients type_id="opencv-matrix">
+  <rows>1</rows>
+  <cols>5</cols>
+  <dt>d</dt>
+  <data>
+    -0.43068369362946907 0.46260466200856626 0.0019347266837011483
+    -0.00079597926847498708 -1.1353427191332257</data></right_distortion_coefficients>
+<rotation_matrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    0.99997950086442533 -0.00089737663666777424 -0.0063397607294598431
+    0.00093583479391003805 0.99998116481605825 0.0060658244582087965
+    0.0063341979897494297 -0.0060716330827265512 0.99996150586286836</data></rotation_matrix>
+<translation_vector type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>1</cols>
+  <dt>d</dt>
+  <data>
+    -0.065727494572504486 0.0020340922969904482 -0.012629534580829983</data></translation_vector>
+<essential_matrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    2.4703501230192422e-05 0.012616946439139328 0.0021106225361188216
+    -0.01221294472229594 -0.00038773978122632355 0.065805032676682002
+    -0.0020955606761941638 -0.065724431236150044 -0.00038579578569012681</data></essential_matrix>
+<fundamental_matrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    4.7481233282313764e-08 2.4295198105691435e-05 -0.0023579950641527737
+    -2.3474944166828575e-05 -7.4666748946303035e-07 0.12657260056353573
+    0.0017675398895647622 -0.12164714498474477 1.</data></fundamental_matrix>
+<R1 type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    0.98272810504110442 -0.032402820932291361 0.18219640160538181
+    0.031866855286231024 0.99947488999891099 0.0058692244658900897
+    -0.1822909078821161 3.8174526205660402e-05 0.98324464069031114</data></R1>
+<R2 type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    0.98158195590697106 -0.030377368076500915 0.1886109205390552
+    0.030932087149245554 0.99952148850277789 2.4046984044025742e-06
+    -0.18852074109348418 0.005831769022850309 0.98205189305231089</data></R2>
+<P1 type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>4</cols>
+  <dt>d</dt>
+  <data>
+    972.50019697958066 0. 133.64853477478027 0. 0. 972.50019697958066
+    238.38552284240723 0. 0. 0. 1. 0.</data></P1>
+<P2 type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>4</cols>
+  <dt>d</dt>
+  <data>
+    972.50019697958066 0. 133.64853477478027 -65.119372900119728 0.
+    972.50019697958066 238.38552284240723 0. 0. 0. 1. 0.</data></P2>
+<Q type_id="opencv-matrix">
+  <rows>4</rows>
+  <cols>4</cols>
+  <dt>d</dt>
+  <data>
+    1. 0. 0. -133.64853477478027 0. 1. 0. -238.38552284240723 0. 0. 0.
+    972.50019697958066 0. 0. 14.934114898053521 0.</data></Q>
+<validPixROI1 type_id="opencv-matrix">
+  <rows>4</rows>
+  <cols>1</cols>
+  <dt>d</dt>
+  <data>
+    0. 0. 640. 479.</data></validPixROI1>
+<validPixROI2 type_id="opencv-matrix">
+  <rows>4</rows>
+  <cols>1</cols>
+  <dt>d</dt>
+  <data>
+    0. 0. 640. 480.</data></validPixROI2>
+</opencv_storage>
